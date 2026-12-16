@@ -1,118 +1,71 @@
 <div align="center">
 
-<img src="brand/printo/printo-logo-azul.svg" alt="printo" height="90">
+<img src="brand/fotoro/FOTORO-logo-horizontal.png" alt="Fotoro" height="110">
 
-### Imprime sin fila.
+### Imprime las fotos del evento al instante
 
-Plataforma para que **estudiantes** suban, paguen y retiren sus impresiones, y para que los **cibers** reciban pedidos ya pagados, ordenados y listos para imprimir.
+Los invitados escanean un QR, eligen sus fotos y el marco, y la impresora del anfitrión hace el resto.
 
-![estado](https://img.shields.io/badge/estado-prototipo%20%2B%20dise%C3%B1o-2442F0)
-![python](https://img.shields.io/badge/python-3.10%2B-0E1433)
+![rama](https://img.shields.io/badge/rama-fotoro--eventos-FF7A1A)
+![python](https://img.shields.io/badge/python-3.10%2B-0F1D3A)
 ![licencia](https://img.shields.io/badge/licencia-MIT-0E9F5E)
-
-<img src="animation/printo-modelo-de-negocio.gif" alt="Animación del modelo de negocio" width="720">
-
-<sub>▶ Versión completa en MP4: <a href="animation/printo-modelo-de-negocio.mp4">animation/printo-modelo-de-negocio.mp4</a></sub>
 
 </div>
 
----
+> Esta rama es la **variante para eventos** de [Printo](../../tree/main). Comparte el mismo motor de impresión.
 
-## ¿De qué va?
+## Cómo funciona
 
-En las zonas universitarias pasa lo mismo cada semana: el ciber tiene **una impresora y 200 chats**, y el estudiante llega a las 7:30 para entregar a las 8:00 y encuentra **14 personas en fila**.
+1. 🪧 El anfitrión imprime el **cartel QR** y lo pega en la mesa.
+2. 📱 El invitado escanea, escribe su nombre y elige **tamaño de hoja** (A4 o A5) y **formato**.
+3. 🖼️ Sube fotos, las acomoda y elige un **marco** para cada una.
+4. 🖨️ El pedido entra a la **cola** y se imprime solo.
 
-**Printo** elimina la fila:
+## Identidad
+<img src="mockups/fotoro/01-identidad-fotoro.png" alt="Identidad Fotoro">
 
-1. 📄 **Sube** tu PDF o la foto de tu cédula.
-2. ✅ **Elige las páginas** y ve el precio exacto.
-3. 💸 **Paga con Deuna** el monto exacto y sube el comprobante.
-4. 🔢 Recibe un **código de 4 dígitos**.
-5. 🖨️ El pedido llega **pagado y ordenado** al ciber y se imprime solo, con una portada (código + nombre).
-6. 🎒 Pasas, dices tu código y te vas.
+## La página de los invitados
+<img src="mockups/fotoro/02-pagina-invitados.png" alt="Página de invitados">
 
-## Identidad de marca
+## Hojas listas para cortar
+<img src="mockups/fotoro/03-hojas-impresas.png" alt="Hojas impresas">
 
-<img src="mockups/01-identidad-printo.png" alt="Identidad de marca de Printo">
+<sub>Fotos de las capturas generadas sintéticamente (sin personas reales).</sub>
 
-| Color | Hex |
-|---|---|
-| Azul Printo | `#2442F0` |
-| Tinta | `#0E1433` |
-| Papel | `#F6F3EC` |
-| Amarillo resaltador | `#FFD23F` |
-| Verde listo | `#0E9F5E` |
-| Coral urgente | `#FF5C39` |
+## Panel del anfitrión y cartel QR
+<img src="mockups/fotoro/04-panel-y-cartel-qr.png" alt="Panel y cartel QR">
 
-Tipografías: **Bricolage Grotesque** (títulos) y **DM Sans** (texto). Tokens en [`brand/printo/tokens.json`](brand/printo/tokens.json).
+## Formatos y características
 
-## Mockups por secciones
+- 14 formatos entre A4 y A5: horizontal, vertical, tiras de 3 fotos, combos A–E (con marcos aleatorios) y versiones A5.
+- Cola con reimpresión, pausa y alertas de papel o error.
+- Marcos por categoría (`demo` incluida: Confeti, Minimal, Noche) y **marcos propios** en PNG transparente: `app/marcos/<id>_<h|v|t>.png`.
+- Modo **A5 directo**: cada pedido A5 sale solo en media hoja, con el tamaño de papel forzado en el driver (Windows).
+- Cartel QR imprimible (4 por hoja), modo oscuro, panel accesible desde el celular.
+- Acceso remoto opcional por túnel; la clave se genera localmente y **nunca** se sube.
 
-### 1 · La app del estudiante
-<img src="mockups/02-app-estudiante.png" alt="App del estudiante: sube, elige, paga, retira">
-
-### 2 · El panel del ciber
-<img src="mockups/03-panel-del-ciber.png" alt="Panel del ciber">
-
-### 3 · Lo que se imprime y lo que se pega
-<img src="mockups/04-impresos-y-qr.png" alt="Portada de impresión, cartel QR y stickers">
-
-### 4 · El modelo de negocio en una hoja
-<img src="mockups/05-modelo-de-negocio.png" alt="Modelo de negocio">
-
-### 5 · Fotografías de campaña
-
-Imágenes generadas con IA para redes y anuncios (estudiantes, cibers, filas, retiro de impresiones) en [`assets/fotos-marketing/`](assets/fotos-marketing).
-
-<p>
-<img src="assets/fotos-marketing/b2_fila.jpg" width="32%"> <img src="assets/fotos-marketing/f2_retiro.jpg" width="32%"> <img src="assets/fotos-marketing/f4_ciber.jpg" width="32%">
-</p>
-
-## Modelo de negocio
-
-- **El estudiante** paga solo lo que imprime, al precio por hoja que fija cada ciber.
-- **El ciber** recibe pedidos pagados y ordenados; no persigue chats ni cobra al apuro.
-- **Printo** cobra una **suscripción mensual al ciber** (primer mes gratis; **precio por definir**).
-
-Detalle en [`docs/modelo-de-negocio.md`](docs/modelo-de-negocio.md) y estado en [`docs/roadmap.md`](docs/roadmap.md).
-
-## Qué hay hoy en el código
-
-La carpeta [`app/`](app) contiene el **motor de impresión** que sirve de base: servidor FastAPI con cola de pedidos, composición de hojas A4/A5, vista previa, panel de administración, cartel QR e impresión en Windows. Las funciones propias de Printo (PDF, precios, Deuna, portada con código) están en el [roadmap](docs/roadmap.md).
+## Inicio rápido
 
 ```bash
 cd app
 python -m venv .venv && source .venv/bin/activate   # en Windows: INICIAR.bat
 pip install -r requirements.txt
-python app.py        # http://localhost:8000  ·  admin: /admin?pin=1234
+python app.py
 ```
 
-Sin impresora conectada corre en **modo simulado**.
+Invitados `http://localhost:8000/` · Panel `http://localhost:8000/admin?pin=1234` · Cartel `http://localhost:8000/qr`.
+Sin impresora real corre en **modo simulado**.
 
-## Variante para eventos: Fotoro
+Personaliza el evento en `app/evento.json`:
 
-El mismo motor, pensado para fiestas (invitados que escanean un QR e imprimen fotos con marcos), vive en la rama **[`fotoro-eventos`](../../tree/fotoro-eventos)** con su propio README, marcos de ejemplo y mockups.
-
-## Estructura
-
-```
-printo/
-├── README.md
-├── LICENSE
-├── animation/   # animación del modelo (MP4 + GIF)
-├── assets/      # fotografías de campaña (generadas con IA)
-├── brand/       # logos SVG y tokens de diseño
-├── docs/        # modelo de negocio y roadmap
-├── mockups/     # identidad, app, panel, impresos, modelo
-└── app/         # motor de impresión (FastAPI)
+```json
+{ "evento": "Boda de Ana y Luis", "pin_admin": "4321", "categoria_activa": "demo", "tamanos": {"A4": true, "A5": true} }
 ```
 
 ## Seguridad
 
-Este repositorio **no** incluye credenciales, claves de túnel ni fotos de usuarios. `ajustes.json`, `fotos_fiesta/` y los binarios de túnel están en `.gitignore`. Si usas un túnel para exponer el panel, la clave se genera localmente en `ajustes.json`.
+`ajustes.json` (clave remota), `fotos_fiesta/` (fotos de invitados) y `cloudflared.exe` están en `.gitignore`. No subas capturas con URLs de túnel.
 
 ## Autor
 
-Hecho por **Dilian Josué Bazurto García** · [@n3bazort](https://github.com/n3bazort) · Instagram [@n2_bazort](https://instagram.com/n2_bazort)
-
-Licencia [MIT](LICENSE).
+**By FOTORO** · [@n2_bazort](https://instagram.com/n2_bazort) · GitHub [@n3bazort](https://github.com/n3bazort) · Licencia [MIT](LICENSE).
