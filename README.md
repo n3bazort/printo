@@ -10,9 +10,9 @@ Plataforma para que **estudiantes** suban, paguen y retiren sus impresiones, y p
 ![python](https://img.shields.io/badge/python-3.10%2B-0E1433)
 ![licencia](https://img.shields.io/badge/licencia-MIT-0E9F5E)
 
-<img src="animation/printo-modelo-de-negocio.gif" alt="Animación del modelo de negocio" width="720">
+<a href="animation/printo-modelo-de-negocio.mp4"><img src="animation/printo-modelo-de-negocio.gif" alt="Animación del modelo de negocio (clic para ver el video con voz)" width="720"></a>
 
-<sub>▶ Versión completa en MP4: <a href="animation/printo-modelo-de-negocio.mp4">animation/printo-modelo-de-negocio.mp4</a></sub>
+<sub>▶ Haz clic en la animación para ver el <b>video completo con narración</b> (58 s).</sub>
 
 </div>
 
@@ -76,7 +76,7 @@ Imágenes generadas con IA para redes y anuncios (estudiantes, cibers, filas, re
 
 - **El estudiante** paga solo lo que imprime, al precio por hoja que fija cada ciber.
 - **El ciber** recibe pedidos pagados y ordenados; no persigue chats ni cobra al apuro.
-- **Printo** cobra una **suscripción mensual al ciber** (primer mes gratis; **precio por definir**).
+- **Printo** cobra una **suscripción de $30/mes por ciber** (primer mes gratis).
 
 Detalle en [`docs/modelo-de-negocio.md`](docs/modelo-de-negocio.md) y estado en [`docs/roadmap.md`](docs/roadmap.md).
 

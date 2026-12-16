@@ -18,10 +18,10 @@ Printo conecta a los dos con un flujo sin fila:
 | Actor | Paga | A quién |
 |---|---|---|
 | Estudiante | Precio por hoja que **fija cada ciber** | Al ciber (Deuna) |
-| Ciber | Suscripción mensual | A Printo |
+| Ciber | **$30 al mes** (suscripción) | A Printo |
 | Printo | — | Primer mes gratis |
 
-> **Precio de la suscripción: por definir.** No hay cifras inventadas en este repo.
+> Primer mes gratis; luego **$30/mes por ciber**.
 
 ## Verificación de pagos (piloto)
 - Fase 1: código Deuna del ciber + comprobante subido por el cliente, revisado en el panel.
@@ -34,4 +34,4 @@ Cibers y copiadoras cerca de universidades, donde la hora pico es predecible (7:
 - Tiempo medio de espera antes/después.
 - Hojas impresas por ciber por día.
 - % de pedidos pagados sin intervención manual.
-- Retención del ciber después del mes gratis.
+- Retención del ciber después del mes gratis (ingreso recurrente: $30 × cibers activos).
