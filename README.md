@@ -60,7 +60,11 @@ Tipografías: **Bricolage Grotesque** (títulos) y **DM Sans** (texto). Tokens e
 ### 4 · El modelo de negocio en una hoja
 <img src="mockups/05-modelo-de-negocio.png" alt="Modelo de negocio">
 
-### 5 · Fotografías de campaña
+### 5 · Feed de Instagram
+
+<img src="mockups/feed/vista_feed_v2.png" alt="Vista del feed de Instagram de printo.ec">
+
+### 6 · Fotografías de campaña
 
 Imágenes generadas con IA para redes y anuncios (estudiantes, cibers, filas, retiro de impresiones) en [`assets/fotos-marketing/`](assets/fotos-marketing).
 
@@ -101,7 +105,8 @@ printo/
 ├── LICENSE
 ├── animation/   # animación del modelo (MP4 + GIF)
 ├── assets/      # fotografías de campaña (generadas con IA)
-├── brand/       # logos SVG y tokens de diseño
+├── brand/       # logos SVG (incl. variantes v2) y tokens de diseño
+├── tools/       # scripts que generan los diseños del feed
 ├── docs/        # modelo de negocio y roadmap
 ├── mockups/     # identidad, app, panel, impresos, modelo
 └── app/         # motor de impresión (FastAPI)
