@@ -1,0 +1,5 @@
+{
+  "evento": "Evento de ejemplo",
+  "categoria_activa": "demo",
+  "tamanos": {"A4": true, "A5": true}
+}

@@ -1,0 +1,13 @@
+# Secretos y estado local — NUNCA subir
+ajustes.json
+*.env
+.env*
+cloudflared*
+*.exe
+fotos_fiesta/
+fotos_originales/
+*.log
+sim_*.txt
+.venv/
+__pycache__/
+*.pyc
