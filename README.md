@@ -10,7 +10,11 @@ Plataforma para que **estudiantes** suban, paguen y retiren sus impresiones, y p
 ![python](https://img.shields.io/badge/python-3.10%2B-0E1433)
 ![licencia](https://img.shields.io/badge/licencia-MIT-0E9F5E)
 
-<a href="animation/printo-modelo-de-negocio.mp4"><img src="animation/printo-modelo-de-negocio.gif" alt="Animación del modelo de negocio (clic para ver el video con voz)" width="720"></a>
+
+
+https://github.com/user-attachments/assets/b9a66cb4-7330-44b1-aa59-038b262d0073
+
+
 
 <sub>▶ Haz clic en la animación para ver el <b>video completo con narración</b> (58 s).</sub>
 
